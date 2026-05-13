@@ -6,7 +6,7 @@
 docker run -d --name zap2xml \
   -v /path/to/output:/xmltv \
   -e OUTPUT_FILE=/xmltv/xmltv.xml \
-  ghcr.io/jesmannstl/zap2xml:latest
+  ghcr.io/JCBird1012/zap2xml:latest
 ```
 
 ## Docker Compose (Recommended)
@@ -15,7 +15,7 @@ docker run -d --name zap2xml \
 services:
   zap2xml:
     container_name: zap2xml
-    image: ghcr.io/jesmannstl/zap2xml:latest
+    image: ghcr.io/JCBird1012/zap2xml:latest
     environment:
       OUTPUT_FILE: /xmltv/xmltv.xml
     volumes:

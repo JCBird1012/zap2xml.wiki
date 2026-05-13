@@ -1,6 +1,6 @@
 ### Running the program
 
-Gather the information necessary for the lineup you wish to download see [Command Line Arguments](https://github.com/jesmannstl/zap2xml?tab=readme-ov-file#command-line-arguments)
+Gather the information necessary for the lineup you wish to download see [Command Line Arguments](https://github.com/JCBird1012/zap2xml?tab=readme-ov-file#command-line-arguments)
 
 # Simple run in Terminal
 
@@ -24,6 +24,6 @@ node dist/index.js --country=MEX --lineupId=MEX-OTA09400 --timespan=360 --postal
 You may also save the `outputFile` to another directory by including the path.
 
 If you download multiple lineups a timeout between lineups to prevent being rate limited.
-If you have multiple lineups you may also want to use https://github.com/jesmannstl/tvmerge to consolidate into a single file
+If you have multiple lineups you may also want to use https://github.com/JCBird1012/tvmerge to consolidate into a single file
 
-See [Scheduling](https://github.com/jesmannstl/zap2xml/wiki/Scheduling) to create a batch file with a Scheduled Task/Cron job
+See [Scheduling](https://github.com/JCBird1012/zap2xml/wiki/Scheduling) to create a batch file with a Scheduled Task/Cron job
