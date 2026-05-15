@@ -4,13 +4,13 @@ Use `--config=path/to/listings.yml` (or the `CONFIG_FILE` environment variable) 
 
 ## Precedence
 
-Settings are resolved in this order, from lowest to highest priority:
+Settings are resolved in this order, from highest to lowest priority:
 
-1. Built-in defaults
-2. `defaults` block in the YAML file
+1. CLI flags
+2. Environment variables
 3. Per-listing values in the YAML file
-4. Environment variables
-5. CLI flags
+4. `defaults` block in the YAML file
+5. Built-in defaults
 
 ## YAML structure
 
