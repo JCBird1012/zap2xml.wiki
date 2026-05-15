@@ -1,4 +1,4 @@
-### How to set up Docker
+# Running with Docker
 
 ## Quick run
 
