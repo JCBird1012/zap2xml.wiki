@@ -1,8 +1,8 @@
-### Running the program
+## Running the program
 
-Gather the information necessary for the lineup you wish to download see [Command Line Arguments](https://github.com/JCBird1012/zap2xml?tab=readme-ov-file#command-line-arguments)
+Gather the information necessary for the lineup you wish to download see [Command Line Arguments](https://github.com/JCBird1012/zap2xml?tab=readme-ov-file#command-line-arguments).
 
-# Simple run in Terminal
+## Simple run in Terminal
 
 Open your Command Prompt/Terminal and change to the zap2xml directory then run with to command line arguments for example:
 ```
@@ -12,7 +12,7 @@ node dist/index.js --country=USA --lineupId=YOUR_LINEUP_ID --timespan=15 --count
 
 This would return an EPG file xmltv.xml in your zap2xml directory (default) from your lineup specified in the US Zip Code 12345
 
-# Advanced options
+## Advanced options
 
 Add more options or run multiple lineups
 This is an example running multiple lineups with various options:
@@ -24,6 +24,6 @@ node dist/index.js --country=MEX --lineupId=MEX-OTA09400 --timespan=360 --postal
 You may also save the `outputFile` to another directory by including the path.
 
 If you download multiple lineups a timeout between lineups to prevent being rate limited.
-If you have multiple lineups you may also want to use https://github.com/JCBird1012/tvmerge to consolidate into a single file
+If you have multiple lineups you may also want to use https://github.com/jesmannstl/tvmerge to consolidate into a single file.
 
-See [Scheduling](https://github.com/JCBird1012/zap2xml/wiki/Scheduling) to create a batch file with a Scheduled Task/Cron job
+See [Scheduling](https://github.com/JCBird1012/zap2xml/wiki/Scheduling) to create a batch file with a scheduled task/cron job.
