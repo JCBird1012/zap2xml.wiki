@@ -46,7 +46,7 @@ Any field can appear in `defaults`, in a listing block, or both. A listing-level
 
 ### Global overrides
 
-All other fields — `timespan`, `pref`, `userAgent`, `timezone`, `appendAsterisk`, `mediaportal`, `nextpvr`, `stationid`, `sortname` — can also be set from the CLI or environment and will override every listing in the YAML.
+All other fields - `timespan`, `pref`, `userAgent`, `timezone`, `appendAsterisk`, `mediaportal`, `nextpvr`, `stationid`, `sortname` - can also be set from the CLI or environment and will override every listing in the YAML.
 
 ### Output files
 
