@@ -9,8 +9,8 @@ An empty template that you can add to Dispatcharr to add streams from various IP
 ## [Global Channel Search](https://github.com/egyptiangio/global-channel-search)
 A program to be used with Dispatcharr to lookup and update fields in channels such as name, logo, Call Sign, and station ID to match up with EPG Channel and [Instructions](https://global-channel-search.jesmann.com) 
 
-## [tvmerge](https://github.com/JCBird1012/tvmerge)
+## [tvmerge](https://github.com/jesmannstl/tvmerge)
 A new updated version of tvmerge (from xmltv tools) also rewritten in node.js to combine two or multiple simultaneously EPG xml files into a single file.
 
-## [tvlogos](https://github.com/JCBird1012/tvlogos)
+## [tvlogos](https://github.com/jesmannstl/tvlogos)
 A collection of tvlogos sorted by country and network named under the common Call Sign used
