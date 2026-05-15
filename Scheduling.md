@@ -1,8 +1,8 @@
-### Scheduling
+# Scheduling
 
 ## Create file for processing
 
-# Windows 
+### Windows 
 
 Create a New text document in your text editor and add the following updating to the directory and lineup for example `zap2xml-run.bat`
 
@@ -22,7 +22,7 @@ node dist/index.js --country=MEX --lineupId=MEX-OTA09400 --timespan=360 --postal
 node path/to/tvmerge/tv_merge.js -i ditvnyc.xml shawcan.xml mex09400ota.xml -o combinedepg.xml
 ```
 
-# Linux, Raspberry Pi, macOS
+### Linux, Raspberry Pi, macOS
 
 Process is similar to windows with minor changes
 Create a New text document in your text editor and add the following updating to the directory and lineup for example `zap2xml-run.sh`
@@ -51,7 +51,7 @@ chmod +x run-zap2xml.sh
 
 ## Daily Schedule
 
-# Windows
+### Windows
 
 Open Task Scheduler (search for it in the Start menu).
 Click "Create Basic Task..."
@@ -61,7 +61,7 @@ For "Action", select "Start a program".
 Browse to your run-zap2xml.bat file.
 Finish the wizard.
 
-# Linux and Raspberry Pi
+### Linux and Raspberry Pi
 
 Schedule a daily task using cron
 Open crontab editor:
@@ -74,7 +74,7 @@ Add the following line to run the script daily at 3:00 AM (or choose your time):
 ```
 Save and exit.
 
-# macOS
+### macOS
 
 Schedule a daily task using launchd
 Create a property list file at `~/Library/LaunchAgents/com.zap2xml.daily.plist` with the following content (update the path as needed):
