@@ -12,8 +12,6 @@ node dist/index.js --country=USA --lineupId=YOUR_LINEUP_ID --timespan=15 --count
 
 This would return an EPG file xmltv.xml in your zap2xml directory (default) from your lineup specified in the US Zip Code 12345
 
-## Advanced options
-
 ## Multiple lineups
 
 To fetch multiple lineups in one run, use a YAML config file:
