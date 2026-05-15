@@ -16,3 +16,4 @@
 | `--nextpvr`        | List `<display name>2 WCBSDT</display name>` tag first to ease matching for NextPVR                             |                                  |
 | `--sortname`       | Sort output alphabetically by CallSign. Default is Channel Number from lineup.                                  |                                  |
 | `--stationid`      | Sort output by StationId. Default is Channel Number from lineup.                                                |                                  |
+| `--config`         | Path to a YAML file defining multiple listings. See [Multi-Listing Config](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config). |  |

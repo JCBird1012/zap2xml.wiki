@@ -14,16 +14,18 @@ This would return an EPG file xmltv.xml in your zap2xml directory (default) from
 
 ## Advanced options
 
-Add more options or run multiple lineups
-This is an example running multiple lineups with various options:
+## Multiple lineups
+
+To fetch multiple lineups in one run, use a YAML config file:
+
 ```
-node dist/index.js --country=USA --lineupId=USA-DITV501-X --timespan=48 --postalCode=10001 --outputFile=ditvnyc.xml
-node dist/index.js --country=CAN --lineupId=CAN-0005995-X --timespan=120 --postalCode=E3B3W4 --appendAsterisk --outputFile=shawcan.xml
-node dist/index.js --country=MEX --lineupId=MEX-OTA09400 --timespan=360 --postalCode=09400 --mediaportal --outputFile=mex09400ota.xml
+node dist/index.js --config=path/to/listings.yml
 ```
+
+See [Multi-Listing Config](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config) for the full YAML format, precedence rules, and Docker setup.
+
 You may also save the `outputFile` to another directory by including the path.
 
-If you download multiple lineups a timeout between lineups to prevent being rate limited.
 If you have multiple lineups you may also want to use https://github.com/jesmannstl/tvmerge to consolidate into a single file.
 
 See [Scheduling](https://github.com/JCBird1012/zap2xml/wiki/Scheduling) to create a batch file with a scheduled task/cron job.

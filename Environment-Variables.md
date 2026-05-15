@@ -16,3 +16,4 @@
 | `NEXTPVR`         | Set `TRUE` to list `<display name>2 WCBSDT</display name>` tag before others to display                         | FALSE                                 | 
 | `SORTNAME`        | Set `TRUE` to sort output alphabetically by CallSign. Default is Channel Number from lineup.                    | FALSE                                 |
 | `STATIONID`       | Set `TRUE` to sort output by StationId. Default is Channel Number from lineup.                                  | FALSE                                 |
+| `CONFIG_FILE`     | Path to a YAML file defining multiple listings. See [Multi-Listing Config](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config). |  |
