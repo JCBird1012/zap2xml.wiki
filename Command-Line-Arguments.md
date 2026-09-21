@@ -17,3 +17,7 @@
 | `--sortname`       | Sort output alphabetically by CallSign. Default is Channel Number from lineup.                                  |                                  |
 | `--stationid`      | Sort output by StationId. Default is Channel Number from lineup.                                                |                                  |
 | `--config`         | Path to a YAML file defining multiple listings. See [Multi-Listing Config](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config). |  |
+| `--merge`            | Also combine every listing into one XMLTV file, deduplicating channels and programmes. See [Merging listings into one file](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config#merging-listings-into-one-file). |                                  |
+| `--mergeOutputFile`  | Output file name for the merged guide. Implies `--merge`.                                                       | merged.xml                       |
+| `--mergeDedupe`      | Which record wins for a duplicate channel and start time: `first` or `last`.                                    | first                            |
+| `--noKeepIndividual` | Write only the merged file, skipping each listing's own output file.                                            |                                  |

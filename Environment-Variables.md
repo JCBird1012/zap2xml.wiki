@@ -17,3 +17,7 @@
 | `SORTNAME`        | Set `TRUE` to sort output alphabetically by CallSign. Default is Channel Number from lineup.                    | FALSE                                 |
 | `STATIONID`       | Set `TRUE` to sort output by StationId. Default is Channel Number from lineup.                                  | FALSE                                 |
 | `CONFIG_FILE`     | Path to a YAML file defining multiple listings. See [Multi-Listing Config](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config). |  |
+| `MERGE`           | Set `TRUE` to also combine every listing into one XMLTV file, deduplicating channels and programmes. See [Merging listings into one file](https://github.com/JCBird1012/zap2xml/wiki/Multi-Listing-Config#merging-listings-into-one-file). | FALSE |
+| `MERGE_OUTPUT_FILE` | Output file name for the merged guide.                                                                        | merged.xml                       |
+| `MERGE_DEDUPE`    | Which record wins for a duplicate channel and start time: `first` or `last`.                                    | first                            |
+| `MERGE_KEEP_INDIVIDUAL` | Set `FALSE` to write only the merged file, skipping each listing's own output file.                       | TRUE                             |
